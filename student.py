@@ -6,4 +6,11 @@ print(f"The name of the student is:" , name)
 print(f"The age of the student is:" , age)
 print(f"The USN of the student is:" , usn)
 print(f"The address of the student is:" , address)
+teacher_name=input("Enter the teacher name:")
+subject=input("Enter the student's subject:")
+course_code=input("Enter the course code:")
+print(f"Teacher_name:{teacher_name}")
+print(f"Subject:{subject}")
+print(f"Course_code:{course_code}")
+
 
